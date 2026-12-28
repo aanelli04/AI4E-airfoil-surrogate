@@ -2,9 +2,9 @@
 
 Progetto didattico per prevedere separatamente CL e CD da geometria del profilo e condizioni di flusso.
 
-## Dati
+##Dati
 
-Il compito nelle slide rimanda alla versione v1 del database High-Reynolds Wind Turbine Airfoil Database (Zenodo 15706284). Qui è stata usata la versione v2 (Zenodo 17639964), con i due archivi necessari:
+Il dataset usato è la v2 del database High-Reynolds Wind Turbine Airfoil Database (Zenodo 17639964), con i due archivi necessari:
 
 - `data/BLENDED_COEFFICIENTS.zip`: polari blended con angolo d'attacco, CL, CD e CM.
 - `data/GEOMETRY.zip`: coordinate dei profili.
